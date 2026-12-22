@@ -1,0 +1,7 @@
+kind: wasmer.io/App.v0
+name: sbx-au
+owner: yuyu58533-hue
+package: .
+locality:
+  regions:
+    - au-sydney
