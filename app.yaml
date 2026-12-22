@@ -1,0 +1,7 @@
+kind: wasmer.io/App.v0
+name: sbx-be
+owner: yuyu58533-hue
+package: .
+locality:
+  regions:
+    - be-mons1
